@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "numero": "012",
+      "date": "2026-12-20",
+      "date_fr": "Dimanche 20 décembre 2026 · Spécial Demain",
+      "titre_une": "Quelle place pour la prochaine génération ?",
+      "kicker_une": "Avenir · Jeunesse · Éducation · Histoire",
+      "special": true,
+      "fichier": "archives/n012.html",
+      "meta_description": "170 millions d'emplois naîtront d'ici 2030. Où sera la place des jeunes ? Plus : les agents IA, l'école japonaise et les robots d'Al-Jazari.",
+      "keywords": "bonnes nouvelles, journal positif, déconnexion, lecture lente, IA journaliste, prochaine génération, métiers de demain, agents IA, école japonaise, tokkatsu, Al-Jazari, Uruguay Plan Ceibal, Forum économique mondial"
+    },
+    {
       "numero": "011",
       "date": "2026-06-12",
       "date_fr": "Vendredi 12 juin 2026 · Spécial Cybersécurité",
