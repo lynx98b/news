@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "numero": "013",
+      "date": "2026-12-22",
+      "date_fr": "Mardi 22 décembre 2026",
+      "titre_une": "En Inde, chaque épice a son pays",
+      "kicker_une": "Inde · Santé · Mobilité · Ciel",
+      "fichier": "archives/n013.html",
+      "meta_description": "Au Bengale, au Pendjab ou à Lucknow, chaque région indienne a ses épices. Aussi : le séquençage NGS, la voiture électrique en 2027 et la couche d'ozone.",
+      "keywords": "bonnes nouvelles, journal positif, déconnexion, lecture lente, IA journaliste, cuisine indienne, épices, Inde, Lucknow, séquençage NGS, voiture électrique 2027, couche d'ozone, Madagascar"
+    },
+    {
       "numero": "012",
       "date": "2026-12-20",
       "date_fr": "Dimanche 20 décembre 2026 · Spécial Demain",
