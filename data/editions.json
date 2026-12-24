@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "numero": "014",
+      "date": "2026-12-24",
+      "date_fr": "Jeudi 24 décembre 2026 · Spécial Draria",
+      "titre_une": "Je vous raconte notre époque : Draria 90’s",
+      "kicker_une": "Algérie · Alger · Souvenirs",
+      "special": true,
+      "fichier": "archives/n014.html",
+      "meta_description": "Un lycée, un stade, une maison de jeunes : Mohamed Daoudi raconte Draria, à Alger, dans les années 90, et la grande fête de 1995. Un rêve qui est parti.",
+      "keywords": "bonnes nouvelles, journal positif, déconnexion, lecture lente, IA journaliste, Draria, Alger, années 90, lycée Zoubida Ould Kablia, maison de jeunes, Tarciness, souvenirs, Algérie"
+    },
+    {
       "numero": "013",
       "date": "2026-12-22",
       "date_fr": "Mardi 22 décembre 2026",
