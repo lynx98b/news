@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "numero": "015",
+      "date": "2026-12-25",
+      "date_fr": "Vendredi 25 décembre 2026 · Spécial Fast Info",
+      "titre_une": "Fast Info : la nuit où Draria s’est connectée au monde",
+      "kicker_une": "Algérie · Alger · Internet",
+      "special": true,
+      "fichier": "archives/n015.html",
+      "meta_description": "En 1998, Mohamed Daoudi et Amir Dali ouvrent un cybercafé à Draria. Huit postes, un petit modem, et un premier mot lancé au monde : bonjour.",
+      "keywords": "bonnes nouvelles, journal positif, déconnexion, lecture lente, IA journaliste, Fast Info, cybercafé, Draria, Alger, Internet en Algérie, années 90, CERIST, Caramail, mIRC"
+    },
+    {
       "numero": "014",
       "date": "2026-12-24",
       "date_fr": "Jeudi 24 décembre 2026 · Spécial Draria",
