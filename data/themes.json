@@ -1,0 +1,125 @@
+{
+  "ami-microbiome": [
+    ["santé", "corps", "nature"]
+  ],
+  "n000": [
+    ["lac", "restauration", "afrique"],
+    ["enfance", "famille", "japon"],
+    ["livre", "culture"],
+    ["lac", "restauration", "europe"],
+    ["forêt", "restauration"],
+    ["oiseaux", "espèce-retrouvée", "biodiversité"],
+    []
+  ],
+  "n001": [
+    ["géologie", "afrique"],
+    ["enfance", "école", "lien"],
+    ["océan", "océan-protection", "pêche"],
+    ["océan", "poulpe", "animaux-marins"],
+    ["océan", "océan-protection", "traité"],
+    ["santé", "maladie-rare", "enfance"]
+  ],
+  "n002": [
+    ["algérie", "voyage"],
+    ["algérie", "musique", "culture"],
+    ["algérie", "culture", "cinéma"],
+    ["algérie", "ia", "cybersécurité", "numérique"],
+    ["algérie", "ciel", "voyage"],
+    ["algérie", "histoire", "méditerranée"]
+  ],
+  "n003": [
+    ["forêt", "femmes", "communauté"],
+    ["énergie", "climat"],
+    ["pantanal", "amérique-latine", "restauration"]
+  ],
+  "n004": [
+    ["papillon", "espèce-retrouvée", "biodiversité"],
+    ["océan", "océan-protection", "traité"],
+    ["jaguar", "pantanal", "amérique-latine", "biodiversité"],
+    ["femmes", "climat"],
+    ["science", "pollution"],
+    ["algérie", "voiture-électrique", "énergie"],
+    ["ciel", "espace", "science"]
+  ],
+  "n005": [
+    ["femmes", "communauté", "restauration", "afrique"],
+    ["océan", "océan-protection"],
+    ["ia", "santé", "numérique"],
+    ["énergie", "communauté"],
+    ["santé", "maladie-rare", "génétique", "afrique"],
+    ["téléphone", "connexion", "numérique"],
+    ["océan", "animaux-marins", "espèce-nouvelle"]
+  ],
+  "n006": [
+    ["amérique-latine", "restauration", "forêt", "biodiversité"],
+    ["énergie", "climat"],
+    ["océan", "pêche", "restauration"],
+    ["santé", "afrique"],
+    ["santé", "corps", "science"],
+    ["océan", "poulpe", "animaux-marins", "espèce-nouvelle"]
+  ],
+  "n007": [
+    ["océan", "animaux-marins"],
+    ["forêt", "restauration", "climat"],
+    ["océan", "animaux-marins", "espèce-retrouvée", "biodiversité"],
+    ["femmes", "agriculture"],
+    ["espèce-retrouvée", "biodiversité", "génétique", "australie"],
+    ["science", "plante"]
+  ],
+  "n008": [
+    ["algérie", "kabylie", "voyage"],
+    ["algérie", "kabylie", "histoire", "voyage"],
+    ["algérie", "kabylie", "culture", "livre"],
+    ["algérie", "kabylie", "histoire"],
+    ["algérie", "kabylie", "côte-algérienne", "méditerranée", "voyage"],
+    ["portrait-pays", "histoire"]
+  ],
+  "n009": [
+    ["algérie", "pêche", "océan", "côte-algérienne", "méditerranée"],
+    ["algérie", "côte-algérienne", "méditerranée", "voyage"],
+    ["algérie", "culture", "langue"],
+    ["algérie", "côte-algérienne", "méditerranée"],
+    ["algérie", "société"],
+    ["algérie", "société", "lien"],
+    ["portrait-pays", "histoire", "méditerranée"]
+  ],
+  "n010": [
+    ["téléphone", "numérique", "connexion"],
+    ["téléphone", "corps", "numérique"],
+    ["internet-histoire", "ia", "connexion", "numérique"],
+    ["ia", "numérique"],
+    ["portrait-pays", "numérique", "école-numérique"]
+  ],
+  "n011": [
+    ["cybersécurité", "métiers", "numérique"],
+    ["cybersécurité", "métiers"],
+    ["cybersécurité", "métiers"],
+    ["cybersécurité", "métiers"],
+    ["cybersécurité", "numérique"],
+    ["portrait-pays", "cybersécurité", "numérique"]
+  ],
+  "n012": [
+    ["métiers", "jeunesse", "ia"],
+    ["ia", "métiers", "numérique"],
+    ["école", "enfance", "japon"],
+    ["robots", "histoire", "ia", "science"],
+    ["portrait-pays", "école", "école-numérique", "amérique-latine"]
+  ],
+  "n013": [
+    ["cuisine", "culture", "plante"],
+    ["santé", "génétique", "maladie-rare", "enfance"],
+    ["voiture-électrique", "énergie"],
+    ["santé", "afrique"],
+    ["jaguar", "pantanal", "amérique-latine", "biodiversité", "restauration"],
+    ["espèce-retrouvée", "biodiversité", "forêt"],
+    ["australie", "restauration", "biodiversité"],
+    ["climat", "ciel", "science", "traité"],
+    ["portrait-pays", "biodiversité", "livre"]
+  ],
+  "n014": [
+    ["algérie", "alger", "jeunesse", "école", "musique", "lien", "années-90"]
+  ],
+  "n015": [
+    ["algérie", "alger", "internet-histoire", "connexion", "numérique", "cybersécurité", "lien", "années-90"]
+  ]
+}
