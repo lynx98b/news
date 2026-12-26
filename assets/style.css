@@ -130,3 +130,6 @@ article.std.split { display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
 .colophon .right { font-family: var(--sans); font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; }
 
 .photo-disclaimer { font-family: var(--sans); font-size: 10px; color: var(--ink-faint); text-align: center; padding: 8px; margin-top: 1rem; border: 1px dashed var(--rule); font-style: italic; }
+
+/* Un encadré ou une photo ne se coupe pas entre deux colonnes */
+.body .encadre, .cover-body .encadre, .body .photo, .body [class*="encadre"], .cover-body [class*="encadre"] { break-inside: avoid; }
